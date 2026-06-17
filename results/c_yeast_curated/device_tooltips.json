@@ -1,0 +1,240 @@
+[
+  {
+    "object_id": "green_cuvette_rack",
+    "label": "cuvette rack",
+    "bbox": [
+      0.72,
+      0.71,
+      0.9,
+      0.82
+    ],
+    "tooltip_explanation": "A rack that holds cuvettes upright. Position/order can encode which sample is being measured.",
+    "evidence_text": "Green rack holding multiple clear rectangular cuvettes.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:00"
+  },
+  {
+    "object_id": "left_foil_capped_flask",
+    "label": "flask or reagent bottle",
+    "bbox": [
+      0.55,
+      0.72,
+      0.64,
+      0.92
+    ],
+    "tooltip_explanation": "A container for liquid culture, media, or reagent. Labels, volume marks, and liquid appearance can provide protocol details.",
+    "evidence_text": "Foil-capped flask/bottle containing amber/yellow liquid.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:00"
+  },
+  {
+    "object_id": "right_foil_capped_flask",
+    "label": "flask or reagent bottle",
+    "bbox": [
+      0.65,
+      0.72,
+      0.73,
+      0.92
+    ],
+    "tooltip_explanation": "A container for liquid culture, media, or reagent. Labels, volume marks, and liquid appearance can provide protocol details.",
+    "evidence_text": "Foil-capped flask/bottle containing amber/yellow liquid.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:00"
+  },
+  {
+    "object_id": "red_ice_bucket",
+    "label": "ice bucket",
+    "bbox": [
+      0.55,
+      0.34,
+      0.83,
+      0.66
+    ],
+    "tooltip_explanation": "A container for keeping samples or reagents cold. Cold handling can matter for cell viability or reaction timing.",
+    "evidence_text": "Red ice bucket with visible ice and the handwritten label 'McClure Lab'.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:00"
+  },
+  {
+    "object_id": "tablet_protocol_screen",
+    "label": "tablet protocol screen",
+    "bbox": [
+      0.31,
+      0.31,
+      0.48,
+      0.76
+    ],
+    "tooltip_explanation": "A tablet displaying notes or instructions. It may contain human-readable protocol text, timers, or labels useful for OCR extraction.",
+    "evidence_text": "Tablet screen displays protocol-like text, though most text is overexposed or unreadable.",
+    "confidence": "medium",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:00"
+  },
+  {
+    "object_id": "ultrospec_10_cell_density_meter",
+    "label": "cell density meter / spectrophotometer",
+    "bbox": [
+      0.84,
+      0.61,
+      0.99,
+      0.92
+    ],
+    "tooltip_explanation": "An optical instrument used to estimate how cloudy a liquid culture is. In yeast work, a visible OD or density value can indicate culture growth or sample concentration.",
+    "evidence_text": "White bench instrument labeled McClure Lab / Ultrospec 10 Cell Density Meter is visible.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:10"
+  },
+  {
+    "object_id": "blue_pipette_tip_box",
+    "label": "pipette tip box",
+    "bbox": [
+      0.73,
+      0.54,
+      0.9,
+      0.86
+    ],
+    "tooltip_explanation": "A lidded box of disposable pipette tips. Seeing a pipette near the box often marks setup for a liquid-transfer step.",
+    "evidence_text": "Open plastic tip box with blue rack and white pipette tips.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:30"
+  },
+  {
+    "object_id": "cuvette_in_hand",
+    "label": "cuvette",
+    "bbox": [
+      0.48,
+      0.55,
+      0.54,
+      0.75
+    ],
+    "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+    "evidence_text": "Clear cuvette is held by gloved hand near the green rack.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:40"
+  },
+  {
+    "object_id": "left_gloved_hand",
+    "label": "gloved hand",
+    "bbox": [
+      0.25,
+      0.47,
+      0.54,
+      0.85
+    ],
+    "tooltip_explanation": "A gloved hand manipulating lab objects. Hand-object interactions are often the best visual signal for protocol steps.",
+    "evidence_text": "Black-gloved hand holds the cuvette.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:40"
+  },
+  {
+    "object_id": "black_micropipette",
+    "label": "micropipette",
+    "bbox": [
+      0.52,
+      0.06,
+      0.94,
+      0.59
+    ],
+    "tooltip_explanation": "A handheld adjustable liquid-transfer tool. Pipette settings and tip placement matter because they determine volume and sample identity.",
+    "evidence_text": "Handheld black/white micropipette is visible on the bench or in hand.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "00:40"
+  },
+  {
+    "object_id": "cuvette_in_rack",
+    "label": "cuvette",
+    "bbox": [
+      0.38,
+      0.72,
+      0.45,
+      0.86
+    ],
+    "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+    "evidence_text": "A clear cuvette is being handled at the green rack.",
+    "confidence": "medium",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "01:00"
+  },
+  {
+    "object_id": "cuvette_held_near_meter",
+    "label": "cuvette",
+    "bbox": [
+      0.49,
+      0.25,
+      0.58,
+      0.58
+    ],
+    "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+    "evidence_text": "Clear cuvette held up by gloved hand near the cell density meter.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "01:40"
+  },
+  {
+    "object_id": "right_gloved_hand",
+    "label": "gloved hand",
+    "bbox": [
+      0.5,
+      0.1,
+      0.93,
+      0.68
+    ],
+    "tooltip_explanation": "A gloved hand manipulating lab objects. Hand-object interactions are often the best visual signal for protocol steps.",
+    "evidence_text": "Gloved hand holds the cuvette.",
+    "confidence": "high",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "01:40"
+  },
+  {
+    "object_id": "measurement_sticky_note",
+    "label": "sticky note",
+    "bbox": [
+      0.37,
+      0.78,
+      0.52,
+      1.0
+    ],
+    "tooltip_explanation": "A temporary handwritten note. In this clip it appears to be used for recording instrument readouts, but exact text should be treated carefully.",
+    "evidence_text": "Scientist writes on a yellow sticky note. Text is only partly readable.",
+    "confidence": "medium",
+    "identity_status": "observed",
+    "validity_status": "agent_reviewed",
+    "bbox_source": "curated_visual_review",
+    "first_seen_timestamp": "02:00"
+  }
+]

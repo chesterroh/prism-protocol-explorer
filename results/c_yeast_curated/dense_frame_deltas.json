@@ -1,0 +1,1340 @@
+[
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:00",
+    "timestamp_b": "00:03",
+    "timestamp_a_seconds": 0.0,
+    "timestamp_b_seconds": 3.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:00 → 00:03: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:03",
+    "timestamp_b": "00:06",
+    "timestamp_a_seconds": 3.0,
+    "timestamp_b_seconds": 6.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:03 → 00:06: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:06",
+    "timestamp_b": "00:09",
+    "timestamp_a_seconds": 6.0,
+    "timestamp_b_seconds": 9.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:06 → 00:09: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:09",
+    "timestamp_b": "00:12",
+    "timestamp_a_seconds": 9.0,
+    "timestamp_b_seconds": 12.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:09 → 00:12: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:12",
+    "timestamp_b": "00:15",
+    "timestamp_a_seconds": 12.0,
+    "timestamp_b_seconds": 15.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:12 → 00:15: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:15",
+    "timestamp_b": "00:18",
+    "timestamp_a_seconds": 15.0,
+    "timestamp_b_seconds": 18.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:15 → 00:18: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:18",
+    "timestamp_b": "00:21",
+    "timestamp_a_seconds": 18.0,
+    "timestamp_b_seconds": 21.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:18 → 00:21: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:21",
+    "timestamp_b": "00:24",
+    "timestamp_a_seconds": 21.0,
+    "timestamp_b_seconds": 24.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:21 → 00:24: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:24",
+    "timestamp_b": "00:27",
+    "timestamp_a_seconds": 24.0,
+    "timestamp_b_seconds": 27.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:24 → 00:27: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:27",
+    "timestamp_b": "00:30",
+    "timestamp_a_seconds": 27.0,
+    "timestamp_b_seconds": 30.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:27 → 00:30: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:30",
+    "timestamp_b": "00:33",
+    "timestamp_a_seconds": 30.0,
+    "timestamp_b_seconds": 33.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:30 → 00:33: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:33",
+    "timestamp_b": "00:36",
+    "timestamp_a_seconds": 33.0,
+    "timestamp_b_seconds": 36.0,
+    "changed_objects": {
+      "added": [
+        "cuvette",
+        "cuvette rack",
+        "micropipette"
+      ],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Potentially important because measurement-related objects appeared.",
+    "delta_summary": "00:33 → 00:36: newly emphasized objects: cuvette, cuvette rack, micropipette.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:36",
+    "timestamp_b": "00:39",
+    "timestamp_a_seconds": 36.0,
+    "timestamp_b_seconds": 39.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:36 → 00:39: no major structured change detected at this sampling interval.",
+    "confidence": "medium"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:39",
+    "timestamp_b": "00:42",
+    "timestamp_a_seconds": 39.0,
+    "timestamp_b_seconds": 42.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Micropipette tip is positioned at/near a cuvette."
+      ],
+      "removed": []
+    },
+    "protocol_relevance": "Potentially important because hand-object interaction changed.",
+    "delta_summary": "00:39 → 00:42: new interaction: Micropipette tip is positioned at/near a cuvette..",
+    "confidence": "medium"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:42",
+    "timestamp_b": "00:45",
+    "timestamp_a_seconds": 42.0,
+    "timestamp_b_seconds": 45.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": [
+        "Micropipette tip is positioned at/near a cuvette."
+      ]
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:42 → 00:45: no major structured change detected at this sampling interval.",
+    "confidence": "medium"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:45",
+    "timestamp_b": "00:48",
+    "timestamp_a_seconds": 45.0,
+    "timestamp_b_seconds": 48.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:45 → 00:48: no major structured change detected at this sampling interval.",
+    "confidence": "medium"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:48",
+    "timestamp_b": "00:51",
+    "timestamp_a_seconds": 48.0,
+    "timestamp_b_seconds": 51.0,
+    "changed_objects": {
+      "added": [],
+      "removed": [
+        "cuvette",
+        "cuvette rack",
+        "micropipette"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:48 → 00:51: objects no longer emphasized: cuvette, cuvette rack, micropipette.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:51",
+    "timestamp_b": "00:54",
+    "timestamp_a_seconds": 51.0,
+    "timestamp_b_seconds": 54.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:51 → 00:54: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:54",
+    "timestamp_b": "00:57",
+    "timestamp_a_seconds": 54.0,
+    "timestamp_b_seconds": 57.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:54 → 00:57: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:57",
+    "timestamp_b": "01:00",
+    "timestamp_a_seconds": 57.0,
+    "timestamp_b_seconds": 60.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:57 → 01:00: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:00",
+    "timestamp_b": "01:03",
+    "timestamp_a_seconds": 60.0,
+    "timestamp_b_seconds": 63.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:00 → 01:03: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:03",
+    "timestamp_b": "01:06",
+    "timestamp_a_seconds": 63.0,
+    "timestamp_b_seconds": 66.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:03 → 01:06: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:06",
+    "timestamp_b": "01:09",
+    "timestamp_a_seconds": 66.0,
+    "timestamp_b_seconds": 69.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:06 → 01:09: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:09",
+    "timestamp_b": "01:12",
+    "timestamp_a_seconds": 69.0,
+    "timestamp_b_seconds": 72.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:09 → 01:12: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:12",
+    "timestamp_b": "01:15",
+    "timestamp_a_seconds": 72.0,
+    "timestamp_b_seconds": 75.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:12 → 01:15: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:15",
+    "timestamp_b": "01:18",
+    "timestamp_a_seconds": 75.0,
+    "timestamp_b_seconds": 78.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:15 → 01:18: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:18",
+    "timestamp_b": "01:21",
+    "timestamp_a_seconds": 78.0,
+    "timestamp_b_seconds": 81.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:18 → 01:21: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:21",
+    "timestamp_b": "01:24",
+    "timestamp_a_seconds": 81.0,
+    "timestamp_b_seconds": 84.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:21 → 01:24: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:24",
+    "timestamp_b": "01:27",
+    "timestamp_a_seconds": 84.0,
+    "timestamp_b_seconds": 87.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:24 → 01:27: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:27",
+    "timestamp_b": "01:30",
+    "timestamp_a_seconds": 87.0,
+    "timestamp_b_seconds": 90.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:27 → 01:30: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:30",
+    "timestamp_b": "01:33",
+    "timestamp_a_seconds": 90.0,
+    "timestamp_b_seconds": 93.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:30 → 01:33: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:33",
+    "timestamp_b": "01:36",
+    "timestamp_a_seconds": 93.0,
+    "timestamp_b_seconds": 96.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:33 → 01:36: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:36",
+    "timestamp_b": "01:39",
+    "timestamp_a_seconds": 96.0,
+    "timestamp_b_seconds": 99.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:36 → 01:39: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:39",
+    "timestamp_b": "01:42",
+    "timestamp_a_seconds": 99.0,
+    "timestamp_b_seconds": 102.0,
+    "changed_objects": {
+      "added": [
+        "cell density meter / spectrophotometer",
+        "cuvette"
+      ],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [
+        "0.00"
+      ],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [
+        "0.00"
+      ],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Cell density meter display reads 0.00 during cuvette/sample handling."
+      ],
+      "removed": []
+    },
+    "protocol_relevance": "Potentially important because visible text/numeric readouts changed.",
+    "delta_summary": "01:39 → 01:42: newly emphasized objects: cell density meter / spectrophotometer, cuvette; new visible text/numbers: 0.00; new interaction: Cell density meter display reads 0.00 during cuvette/sample handling..",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:42",
+    "timestamp_b": "01:45",
+    "timestamp_a_seconds": 102.0,
+    "timestamp_b_seconds": 105.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:42 → 01:45: no major structured change detected at this sampling interval.",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:45",
+    "timestamp_b": "01:48",
+    "timestamp_a_seconds": 105.0,
+    "timestamp_b_seconds": 108.0,
+    "changed_objects": {
+      "added": [],
+      "removed": [
+        "cell density meter / spectrophotometer",
+        "cuvette"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": [
+        "0.00"
+      ]
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": [
+        "0.00"
+      ]
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": [
+        "Cell density meter display reads 0.00 during cuvette/sample handling."
+      ]
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:45 → 01:48: objects no longer emphasized: cell density meter / spectrophotometer, cuvette.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:48",
+    "timestamp_b": "01:51",
+    "timestamp_a_seconds": 108.0,
+    "timestamp_b_seconds": 111.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:48 → 01:51: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:51",
+    "timestamp_b": "01:54",
+    "timestamp_a_seconds": 111.0,
+    "timestamp_b_seconds": 114.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:51 → 01:54: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:54",
+    "timestamp_b": "01:57",
+    "timestamp_a_seconds": 114.0,
+    "timestamp_b_seconds": 117.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:54 → 01:57: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:57",
+    "timestamp_b": "02:00",
+    "timestamp_a_seconds": 117.0,
+    "timestamp_b_seconds": 120.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:57 → 02:00: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:00",
+    "timestamp_b": "02:03",
+    "timestamp_a_seconds": 120.0,
+    "timestamp_b_seconds": 123.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "02:00 → 02:03: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:03",
+    "timestamp_b": "02:06",
+    "timestamp_a_seconds": 123.0,
+    "timestamp_b_seconds": 126.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "02:03 → 02:06: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:06",
+    "timestamp_b": "02:09",
+    "timestamp_a_seconds": 126.0,
+    "timestamp_b_seconds": 129.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "02:06 → 02:09: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:09",
+    "timestamp_b": "02:12",
+    "timestamp_a_seconds": 129.0,
+    "timestamp_b_seconds": 132.0,
+    "changed_objects": {
+      "added": [
+        "cell density meter / spectrophotometer"
+      ],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [
+        "0.37"
+      ],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [
+        "0.37"
+      ],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Cell density meter display reads 0.37."
+      ],
+      "removed": []
+    },
+    "protocol_relevance": "Potentially important because visible text/numeric readouts changed.",
+    "delta_summary": "02:09 → 02:12: newly emphasized objects: cell density meter / spectrophotometer; new visible text/numbers: 0.37; new interaction: Cell density meter display reads 0.37..",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:12",
+    "timestamp_b": "02:15",
+    "timestamp_a_seconds": 132.0,
+    "timestamp_b_seconds": 135.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "02:12 → 02:15: no major structured change detected at this sampling interval.",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:15",
+    "timestamp_b": "02:18",
+    "timestamp_a_seconds": 135.0,
+    "timestamp_b_seconds": 138.0,
+    "changed_objects": {
+      "added": [],
+      "removed": [
+        "cell density meter / spectrophotometer"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": [
+        "0.37"
+      ]
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": [
+        "0.37"
+      ]
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": [
+        "Cell density meter display reads 0.37."
+      ]
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "02:15 → 02:18: objects no longer emphasized: cell density meter / spectrophotometer.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:18",
+    "timestamp_b": "02:21",
+    "timestamp_a_seconds": 138.0,
+    "timestamp_b_seconds": 141.0,
+    "changed_objects": {
+      "added": [
+        "cell density meter / spectrophotometer",
+        "sticky note"
+      ],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [
+        "0.60"
+      ],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [
+        "0.60"
+      ],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Cell density meter display reads 0.60 while notes are being written."
+      ],
+      "removed": []
+    },
+    "protocol_relevance": "Potentially important because visible text/numeric readouts changed.",
+    "delta_summary": "02:18 → 02:21: newly emphasized objects: cell density meter / spectrophotometer, sticky note; new visible text/numbers: 0.60; new interaction: Cell density meter display reads 0.60 while notes are being written..",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:21",
+    "timestamp_b": "02:24",
+    "timestamp_a_seconds": 141.0,
+    "timestamp_b_seconds": 144.0,
+    "changed_objects": {
+      "added": [],
+      "removed": [
+        "cell density meter / spectrophotometer",
+        "sticky note"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": [
+        "0.60"
+      ]
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": [
+        "0.60"
+      ]
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": [
+        "Cell density meter display reads 0.60 while notes are being written."
+      ]
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "02:21 → 02:24: objects no longer emphasized: cell density meter / spectrophotometer, sticky note.",
+    "confidence": "low"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:24",
+    "timestamp_b": "02:27",
+    "timestamp_a_seconds": 144.0,
+    "timestamp_b_seconds": 147.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "02:24 → 02:27: no major structured change detected at this sampling interval.",
+    "confidence": "low"
+  }
+]

@@ -1,0 +1,478 @@
+[
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:00",
+    "timestamp_b": "00:10",
+    "timestamp_a_seconds": 0.0,
+    "timestamp_b_seconds": 10.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": []
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:00 → 00:10: no major structured change detected at this sampling interval.",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:10",
+    "timestamp_b": "00:20",
+    "timestamp_a_seconds": 10.0,
+    "timestamp_b_seconds": 20.0,
+    "changed_objects": {
+      "added": [],
+      "removed": [
+        "cuvette rack"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Two foil-capped flasks/bottles containing amber liquid are held up in front of the camera."
+      ],
+      "removed": []
+    },
+    "protocol_relevance": "Potentially important because hand-object interaction changed.",
+    "delta_summary": "00:10 → 00:20: objects no longer emphasized: cuvette rack; new interaction: Two foil-capped flasks/bottles containing amber liquid are held up in front of the camera..",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:20",
+    "timestamp_b": "00:30",
+    "timestamp_a_seconds": 20.0,
+    "timestamp_b_seconds": 30.0,
+    "changed_objects": {
+      "added": [
+        "cuvette rack",
+        "micropipette",
+        "pipette tip box"
+      ],
+      "removed": [
+        "flask or reagent bottle",
+        "tablet protocol screen"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "A micropipette is held near an open pipette-tip box."
+      ],
+      "removed": [
+        "Two foil-capped flasks/bottles containing amber liquid are held up in front of the camera."
+      ]
+    },
+    "protocol_relevance": "Potentially important because hand-object interaction changed.",
+    "delta_summary": "00:20 → 00:30: newly emphasized objects: cuvette rack, micropipette, pipette tip box; objects no longer emphasized: flask or reagent bottle, tablet protocol screen; new interaction: A micropipette is held near an open pipette-tip box..",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:30",
+    "timestamp_b": "00:40",
+    "timestamp_a_seconds": 30.0,
+    "timestamp_b_seconds": 40.0,
+    "changed_objects": {
+      "added": [
+        "cuvette",
+        "gloved hand",
+        "tablet protocol screen"
+      ],
+      "removed": [
+        "pipette tip box"
+      ]
+    },
+    "changed_text": {
+      "added": [
+        "McClure Lab"
+      ],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Micropipette tip is positioned at the opening of a cuvette held over the cuvette rack."
+      ],
+      "removed": [
+        "A micropipette is held near an open pipette-tip box."
+      ]
+    },
+    "protocol_relevance": "Potentially important because visible text/numeric readouts changed.",
+    "delta_summary": "00:30 → 00:40: newly emphasized objects: cuvette, gloved hand, tablet protocol screen; objects no longer emphasized: pipette tip box; new visible text/numbers: McClure Lab; new interaction: Micropipette tip is positioned at the opening of a cuvette held over the cuvette rack..",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:40",
+    "timestamp_b": "00:50",
+    "timestamp_a_seconds": 40.0,
+    "timestamp_b_seconds": 50.0,
+    "changed_objects": {
+      "added": [
+        "flask or reagent bottle",
+        "pipette tip box"
+      ],
+      "removed": [
+        "cuvette",
+        "gloved hand"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": [
+        "McClure Lab"
+      ]
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": [
+        "Micropipette tip is positioned at the opening of a cuvette held over the cuvette rack."
+      ]
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "00:40 → 00:50: newly emphasized objects: flask or reagent bottle, pipette tip box; objects no longer emphasized: cuvette, gloved hand.",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "00:50",
+    "timestamp_b": "01:00",
+    "timestamp_a_seconds": 50.0,
+    "timestamp_b_seconds": 60.0,
+    "changed_objects": {
+      "added": [
+        "cuvette"
+      ],
+      "removed": [
+        "flask or reagent bottle",
+        "tablet protocol screen"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Gloved hand handles or places a cuvette in the green cuvette rack."
+      ],
+      "removed": []
+    },
+    "protocol_relevance": "Potentially important because hand-object interaction changed.",
+    "delta_summary": "00:50 → 01:00: newly emphasized objects: cuvette; objects no longer emphasized: flask or reagent bottle, tablet protocol screen; new interaction: Gloved hand handles or places a cuvette in the green cuvette rack..",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:00",
+    "timestamp_b": "01:10",
+    "timestamp_a_seconds": 60.0,
+    "timestamp_b_seconds": 70.0,
+    "changed_objects": {
+      "added": [],
+      "removed": [
+        "cuvette"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": [
+        "Gloved hand handles or places a cuvette in the green cuvette rack."
+      ]
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:00 → 01:10: objects no longer emphasized: cuvette.",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:10",
+    "timestamp_b": "01:20",
+    "timestamp_a_seconds": 70.0,
+    "timestamp_b_seconds": 80.0,
+    "changed_objects": {
+      "added": [
+        "tablet protocol screen"
+      ],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [
+        "0.00"
+      ],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [
+        "0.00"
+      ],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Cell density meter display is visible and reads 0.00."
+      ],
+      "removed": []
+    },
+    "protocol_relevance": "Potentially important because visible text/numeric readouts changed.",
+    "delta_summary": "01:10 → 01:20: newly emphasized objects: tablet protocol screen; new visible text/numbers: 0.00; new interaction: Cell density meter display is visible and reads 0.00..",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:20",
+    "timestamp_b": "01:30",
+    "timestamp_a_seconds": 80.0,
+    "timestamp_b_seconds": 90.0,
+    "changed_objects": {
+      "added": [],
+      "removed": [
+        "tablet protocol screen"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Gloved finger presses a button on the cell density meter while the display reads 0.00."
+      ],
+      "removed": [
+        "Cell density meter display is visible and reads 0.00."
+      ]
+    },
+    "protocol_relevance": "Potentially important because hand-object interaction changed.",
+    "delta_summary": "01:20 → 01:30: objects no longer emphasized: tablet protocol screen; new interaction: Gloved finger presses a button on the cell density meter while the display reads 0.00..",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:30",
+    "timestamp_b": "01:40",
+    "timestamp_a_seconds": 90.0,
+    "timestamp_b_seconds": 100.0,
+    "changed_objects": {
+      "added": [
+        "cuvette",
+        "gloved hand"
+      ],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [],
+      "removed": [
+        "0.00"
+      ]
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": [
+        "0.00"
+      ]
+    },
+    "interaction_change": {
+      "added": [
+        "Clear cuvette is held near the cell density meter after earlier zero readings."
+      ],
+      "removed": [
+        "Gloved finger presses a button on the cell density meter while the display reads 0.00."
+      ]
+    },
+    "protocol_relevance": "Potentially important because hand-object interaction changed.",
+    "delta_summary": "01:30 → 01:40: newly emphasized objects: cuvette, gloved hand; new interaction: Clear cuvette is held near the cell density meter after earlier zero readings..",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:40",
+    "timestamp_b": "01:50",
+    "timestamp_a_seconds": 100.0,
+    "timestamp_b_seconds": 110.0,
+    "changed_objects": {
+      "added": [
+        "tablet protocol screen"
+      ],
+      "removed": [
+        "cuvette",
+        "cuvette rack",
+        "gloved hand",
+        "micropipette"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [],
+      "removed": [
+        "Clear cuvette is held near the cell density meter after earlier zero readings."
+      ]
+    },
+    "protocol_relevance": "Contextual scene transition; review before turning into a protocol step.",
+    "delta_summary": "01:40 → 01:50: newly emphasized objects: tablet protocol screen; objects no longer emphasized: cuvette, cuvette rack, gloved hand, micropipette.",
+    "confidence": "medium"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "01:50",
+    "timestamp_b": "02:00",
+    "timestamp_a_seconds": 110.0,
+    "timestamp_b_seconds": 120.0,
+    "changed_objects": {
+      "added": [
+        "cuvette rack",
+        "flask or reagent bottle",
+        "sticky note"
+      ],
+      "removed": [
+        "pipette tip box"
+      ]
+    },
+    "changed_text": {
+      "added": [],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Scientist writes on a yellow sticky note near the meter."
+      ],
+      "removed": []
+    },
+    "protocol_relevance": "Potentially important because hand-object interaction changed.",
+    "delta_summary": "01:50 → 02:00: newly emphasized objects: cuvette rack, flask or reagent bottle, sticky note; objects no longer emphasized: pipette tip box; new interaction: Scientist writes on a yellow sticky note near the meter..",
+    "confidence": "medium"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:00",
+    "timestamp_b": "02:10",
+    "timestamp_a_seconds": 120.0,
+    "timestamp_b_seconds": 130.0,
+    "changed_objects": {
+      "added": [
+        "micropipette"
+      ],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [
+        "0.37"
+      ],
+      "removed": []
+    },
+    "changed_numbers": {
+      "added": [
+        "0.37"
+      ],
+      "removed": []
+    },
+    "interaction_change": {
+      "added": [
+        "Cell density meter reads 0.37 while the scientist writes a note."
+      ],
+      "removed": [
+        "Scientist writes on a yellow sticky note near the meter."
+      ]
+    },
+    "protocol_relevance": "Potentially important because visible text/numeric readouts changed.",
+    "delta_summary": "02:00 → 02:10: newly emphasized objects: micropipette; new visible text/numbers: 0.37; new interaction: Cell density meter reads 0.37 while the scientist writes a note..",
+    "confidence": "high"
+  },
+  {
+    "video_id": "C-yeast",
+    "timestamp_a": "02:10",
+    "timestamp_b": "02:20",
+    "timestamp_a_seconds": 130.0,
+    "timestamp_b_seconds": 140.0,
+    "changed_objects": {
+      "added": [],
+      "removed": []
+    },
+    "changed_text": {
+      "added": [
+        "0.60"
+      ],
+      "removed": [
+        "0.37"
+      ]
+    },
+    "changed_numbers": {
+      "added": [
+        "0.60"
+      ],
+      "removed": [
+        "0.37"
+      ]
+    },
+    "interaction_change": {
+      "added": [
+        "Cell density meter reads 0.60 while the scientist writes a note."
+      ],
+      "removed": [
+        "Cell density meter reads 0.37 while the scientist writes a note."
+      ]
+    },
+    "protocol_relevance": "Potentially important because visible text/numeric readouts changed.",
+    "delta_summary": "02:10 → 02:20: new visible text/numbers: 0.60; new interaction: Cell density meter reads 0.60 while the scientist writes a note..",
+    "confidence": "high"
+  }
+]

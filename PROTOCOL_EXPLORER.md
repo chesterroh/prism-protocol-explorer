@@ -57,6 +57,14 @@ Search the extracted evidence locally:
 python3 scripts/protocol_explorer.py ask "what OD value appears on the device?" --out outputs_c
 ```
 
+Export public-safe text-only results for repo submission:
+
+```bash
+python3 scripts/export_public_results.py \
+  --input outputs_c \
+  --output results/c_yeast_curated
+```
+
 ## Important outputs
 
 - `outputs_c/orientation_observations.json`
@@ -69,6 +77,9 @@ python3 scripts/protocol_explorer.py ask "what OD value appears on the device?" 
 - `outputs_c/draft_protocol.md`
 - `outputs_c/viewer/index.html`
 - `outputs_c/vlm_prompts.jsonl`
+
+For public submission, use the sanitized copies under `results/c_yeast_curated/`.
+Those files remove local frame paths and exclude all video/frame/viewer assets.
 
 ## Analyzer modes
 

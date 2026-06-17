@@ -1,0 +1,14 @@
+{
+  "analyzer": "curated_c_yeast",
+  "orientation_frames": 15,
+  "dense_frames": 50,
+  "dense_observations": 50,
+  "dense_deltas": 49,
+  "observations": 15,
+  "combined_observations": 65,
+  "devices": 14,
+  "deltas": 14,
+  "numeric_readouts": 9,
+  "protocol_events": 16,
+  "privacy_note": "Do not publish sampled frames/viewer for restricted workshop media."
+}

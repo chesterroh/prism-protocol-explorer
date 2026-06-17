@@ -16,6 +16,10 @@ Use this checklist before pushing or sharing the repository.
 - Text-only derived observations/results that do not include or reproduce frames
 - Documentation explaining limitations and uncertainty
 
+The committed `results/c_yeast_curated/` bundle was exported with
+`scripts/export_public_results.py`, which strips local paths and private media
+references before publication.
+
 ## Recommended pre-push checks
 
 ```bash

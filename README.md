@@ -15,6 +15,16 @@ This repository contains a workshop prototype for turning a lab video into:
 
 The current implementation includes a `curated_c_yeast` analyzer for the PRISM workshop C-yeast clip. It is a reviewed, clip-specific baseline for demonstrating the pipeline while a generic VLM/OCR analyzer is improved.
 
+## Submitted results
+
+Public-safe intermediate experiment results are included in:
+
+```text
+results/c_yeast_curated/
+```
+
+That folder contains text-only JSON/CSV/Markdown outputs: observations, dense observations, deltas, device/tooltips, numeric readouts, protocol events, the pipeline summary, and a draft evidence reconstruction. It intentionally excludes all private video, audio, frames, crops, screenshots, thumbnails, contact sheets, and viewer assets.
+
 ## Privacy and publication rules
 
 Do **not** commit or publish workshop videos, extracted frames, screenshots, crops, thumbnails, contact sheets, audio, or generated viewers that reproduce private media.
@@ -114,9 +124,10 @@ These are visible instrument readouts from video evidence. They do not by themse
 
 ```text
 scripts/protocol_explorer.py      Main CLI pipeline
+scripts/export_public_results.py  Sanitizer for public-safe text result export
 scripts/run_protocol_explorer.sh  One-command local C-yeast run
 scripts/extract_keyframes.sh      Optional private keyframe extraction helper
+results/c_yeast_curated/          Public-safe submitted intermediate results
 PROTOCOL_EXPLORER.md              Detailed pipeline notes
 docs/PUBLISHING.md                Public-release checklist
 ```
-

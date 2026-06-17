@@ -1,0 +1,1609 @@
+[
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 0,
+    "timestamp_seconds": 0.0,
+    "timestamp": "00:00",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 1,
+    "timestamp_seconds": 3.0,
+    "timestamp": "00:03",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 2,
+    "timestamp_seconds": 6.0,
+    "timestamp": "00:06",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 3,
+    "timestamp_seconds": 9.0,
+    "timestamp": "00:09",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 4,
+    "timestamp_seconds": 12.0,
+    "timestamp": "00:12",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 5,
+    "timestamp_seconds": 15.0,
+    "timestamp": "00:15",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 6,
+    "timestamp_seconds": 18.0,
+    "timestamp": "00:18",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 7,
+    "timestamp_seconds": 21.0,
+    "timestamp": "00:21",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 8,
+    "timestamp_seconds": 24.0,
+    "timestamp": "00:24",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 9,
+    "timestamp_seconds": 27.0,
+    "timestamp": "00:27",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 10,
+    "timestamp_seconds": 30.0,
+    "timestamp": "00:30",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 11,
+    "timestamp_seconds": 33.0,
+    "timestamp": "00:33",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 12,
+    "timestamp_seconds": 36.0,
+    "timestamp": "00:36",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cuvette and micropipette/sample handling segment; exact transferred volume is not readable.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "green_cuvette_rack",
+        "label": "cuvette rack",
+        "bbox": [
+          0.5,
+          0.58,
+          0.72,
+          0.75
+        ],
+        "tooltip_explanation": "A rack that holds cuvettes upright. Position/order can encode which sample is being measured.",
+        "evidence_text": "Green rack holding multiple clear rectangular cuvettes.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "black_micropipette",
+        "label": "micropipette",
+        "bbox": [
+          0.58,
+          0.05,
+          0.98,
+          0.55
+        ],
+        "tooltip_explanation": "A handheld adjustable liquid-transfer tool. Pipette settings and tip placement matter because they determine volume and sample identity.",
+        "evidence_text": "Handheld black/white micropipette is visible on the bench or in hand.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "cuvette_dense_36",
+        "label": "cuvette",
+        "bbox": [
+          0.38,
+          0.5,
+          0.5,
+          0.76
+        ],
+        "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+        "evidence_text": "Clear cuvette handled near the green rack.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "medium",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 13,
+    "timestamp_seconds": 39.0,
+    "timestamp": "00:39",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cuvette and micropipette/sample handling segment; exact transferred volume is not readable.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "green_cuvette_rack",
+        "label": "cuvette rack",
+        "bbox": [
+          0.5,
+          0.58,
+          0.72,
+          0.75
+        ],
+        "tooltip_explanation": "A rack that holds cuvettes upright. Position/order can encode which sample is being measured.",
+        "evidence_text": "Green rack holding multiple clear rectangular cuvettes.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "black_micropipette",
+        "label": "micropipette",
+        "bbox": [
+          0.58,
+          0.05,
+          0.98,
+          0.55
+        ],
+        "tooltip_explanation": "A handheld adjustable liquid-transfer tool. Pipette settings and tip placement matter because they determine volume and sample identity.",
+        "evidence_text": "Handheld black/white micropipette is visible on the bench or in hand.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "cuvette_dense_39",
+        "label": "cuvette",
+        "bbox": [
+          0.38,
+          0.5,
+          0.5,
+          0.76
+        ],
+        "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+        "evidence_text": "Clear cuvette handled near the green rack.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "medium",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 14,
+    "timestamp_seconds": 42.0,
+    "timestamp": "00:42",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cuvette and micropipette/sample handling segment; exact transferred volume is not readable.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "green_cuvette_rack",
+        "label": "cuvette rack",
+        "bbox": [
+          0.5,
+          0.58,
+          0.72,
+          0.75
+        ],
+        "tooltip_explanation": "A rack that holds cuvettes upright. Position/order can encode which sample is being measured.",
+        "evidence_text": "Green rack holding multiple clear rectangular cuvettes.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "black_micropipette",
+        "label": "micropipette",
+        "bbox": [
+          0.58,
+          0.05,
+          0.98,
+          0.55
+        ],
+        "tooltip_explanation": "A handheld adjustable liquid-transfer tool. Pipette settings and tip placement matter because they determine volume and sample identity.",
+        "evidence_text": "Handheld black/white micropipette is visible on the bench or in hand.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "cuvette_dense_42",
+        "label": "cuvette",
+        "bbox": [
+          0.38,
+          0.5,
+          0.5,
+          0.76
+        ],
+        "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+        "evidence_text": "Clear cuvette handled near the green rack.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [
+      {
+        "interaction_id": "dense_pipette_at_cuvette_42",
+        "description": "Micropipette tip is positioned at/near a cuvette.",
+        "objects_involved": [
+          "black_micropipette",
+          "cuvette_dense_42"
+        ],
+        "protocol_relevance": "Corroborates cuvette/sample transfer segment.",
+        "confidence": "medium",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "confidence": "medium",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 15,
+    "timestamp_seconds": 45.0,
+    "timestamp": "00:45",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cuvette and micropipette/sample handling segment; exact transferred volume is not readable.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "green_cuvette_rack",
+        "label": "cuvette rack",
+        "bbox": [
+          0.5,
+          0.58,
+          0.72,
+          0.75
+        ],
+        "tooltip_explanation": "A rack that holds cuvettes upright. Position/order can encode which sample is being measured.",
+        "evidence_text": "Green rack holding multiple clear rectangular cuvettes.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "black_micropipette",
+        "label": "micropipette",
+        "bbox": [
+          0.58,
+          0.05,
+          0.98,
+          0.55
+        ],
+        "tooltip_explanation": "A handheld adjustable liquid-transfer tool. Pipette settings and tip placement matter because they determine volume and sample identity.",
+        "evidence_text": "Handheld black/white micropipette is visible on the bench or in hand.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "cuvette_dense_45",
+        "label": "cuvette",
+        "bbox": [
+          0.38,
+          0.5,
+          0.5,
+          0.76
+        ],
+        "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+        "evidence_text": "Clear cuvette handled near the green rack.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "medium",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 16,
+    "timestamp_seconds": 48.0,
+    "timestamp": "00:48",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cuvette and micropipette/sample handling segment; exact transferred volume is not readable.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "green_cuvette_rack",
+        "label": "cuvette rack",
+        "bbox": [
+          0.5,
+          0.58,
+          0.72,
+          0.75
+        ],
+        "tooltip_explanation": "A rack that holds cuvettes upright. Position/order can encode which sample is being measured.",
+        "evidence_text": "Green rack holding multiple clear rectangular cuvettes.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "black_micropipette",
+        "label": "micropipette",
+        "bbox": [
+          0.58,
+          0.05,
+          0.98,
+          0.55
+        ],
+        "tooltip_explanation": "A handheld adjustable liquid-transfer tool. Pipette settings and tip placement matter because they determine volume and sample identity.",
+        "evidence_text": "Handheld black/white micropipette is visible on the bench or in hand.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "cuvette_dense_48",
+        "label": "cuvette",
+        "bbox": [
+          0.38,
+          0.5,
+          0.5,
+          0.76
+        ],
+        "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+        "evidence_text": "Clear cuvette handled near the green rack.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "medium",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 17,
+    "timestamp_seconds": 51.0,
+    "timestamp": "00:51",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 18,
+    "timestamp_seconds": 54.0,
+    "timestamp": "00:54",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 19,
+    "timestamp_seconds": 57.0,
+    "timestamp": "00:57",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 20,
+    "timestamp_seconds": 60.0,
+    "timestamp": "01:00",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 21,
+    "timestamp_seconds": 63.0,
+    "timestamp": "01:03",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 22,
+    "timestamp_seconds": 66.0,
+    "timestamp": "01:06",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 23,
+    "timestamp_seconds": 69.0,
+    "timestamp": "01:09",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 24,
+    "timestamp_seconds": 72.0,
+    "timestamp": "01:12",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 25,
+    "timestamp_seconds": 75.0,
+    "timestamp": "01:15",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 26,
+    "timestamp_seconds": 78.0,
+    "timestamp": "01:18",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 27,
+    "timestamp_seconds": 81.0,
+    "timestamp": "01:21",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 28,
+    "timestamp_seconds": 84.0,
+    "timestamp": "01:24",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 29,
+    "timestamp_seconds": 87.0,
+    "timestamp": "01:27",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 30,
+    "timestamp_seconds": 90.0,
+    "timestamp": "01:30",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 31,
+    "timestamp_seconds": 93.0,
+    "timestamp": "01:33",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 32,
+    "timestamp_seconds": 96.0,
+    "timestamp": "01:36",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 33,
+    "timestamp_seconds": 99.0,
+    "timestamp": "01:39",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 34,
+    "timestamp_seconds": 102.0,
+    "timestamp": "01:42",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cell density meter display is readable and shows 0.00 while cuvette/sample handling occurs nearby.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "ultrospec_10_cell_density_meter",
+        "label": "cell density meter / spectrophotometer",
+        "bbox": [
+          0.43,
+          0.62,
+          0.66,
+          1.0
+        ],
+        "tooltip_explanation": "An optical instrument used to estimate how cloudy a liquid culture is. In yeast work, a visible OD or density value can indicate culture growth or sample concentration.",
+        "evidence_text": "White bench instrument labeled McClure Lab / Ultrospec 10 Cell Density Meter is visible.",
+        "confidence": "high",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "cuvette_dense_102",
+        "label": "cuvette",
+        "bbox": [
+          0.5,
+          0.25,
+          0.6,
+          0.56
+        ],
+        "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+        "evidence_text": "Clear cuvette held above/near the meter.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [
+      {
+        "text": "0.00",
+        "source": "cell density meter display",
+        "bbox": [
+          0.505,
+          0.745,
+          0.57,
+          0.865
+        ],
+        "confidence": "medium",
+        "notes": "",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "numeric_readouts": [
+      {
+        "value": "0.00",
+        "unit": "",
+        "source": "cell density meter display",
+        "bbox": [
+          0.505,
+          0.745,
+          0.57,
+          0.865
+        ],
+        "confidence": "medium",
+        "notes": "Read from dense frame; display is visible but partly affected by hand/camera angle.",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "interactions": [
+      {
+        "interaction_id": "dense_zero_readout_102",
+        "description": "Cell density meter display reads 0.00 during cuvette/sample handling.",
+        "objects_involved": [
+          "ultrospec_10_cell_density_meter"
+        ],
+        "protocol_relevance": "Additional evidence for zero/blank meter state.",
+        "confidence": "medium",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "confidence": "high",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 35,
+    "timestamp_seconds": 105.0,
+    "timestamp": "01:45",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cell density meter display is readable and shows 0.00 while cuvette/sample handling occurs nearby.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "ultrospec_10_cell_density_meter",
+        "label": "cell density meter / spectrophotometer",
+        "bbox": [
+          0.43,
+          0.62,
+          0.66,
+          1.0
+        ],
+        "tooltip_explanation": "An optical instrument used to estimate how cloudy a liquid culture is. In yeast work, a visible OD or density value can indicate culture growth or sample concentration.",
+        "evidence_text": "White bench instrument labeled McClure Lab / Ultrospec 10 Cell Density Meter is visible.",
+        "confidence": "high",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "cuvette_dense_105",
+        "label": "cuvette",
+        "bbox": [
+          0.5,
+          0.25,
+          0.6,
+          0.56
+        ],
+        "tooltip_explanation": "A small clear rectangular tube placed in a spectrophotometer or density meter. It holds the liquid sample while the instrument reads optical density.",
+        "evidence_text": "Clear cuvette held above/near the meter.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [
+      {
+        "text": "0.00",
+        "source": "cell density meter display",
+        "bbox": [
+          0.505,
+          0.745,
+          0.57,
+          0.865
+        ],
+        "confidence": "medium",
+        "notes": "",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "numeric_readouts": [
+      {
+        "value": "0.00",
+        "unit": "",
+        "source": "cell density meter display",
+        "bbox": [
+          0.505,
+          0.745,
+          0.57,
+          0.865
+        ],
+        "confidence": "medium",
+        "notes": "Read from dense frame; display is visible but partly affected by hand/camera angle.",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "interactions": [
+      {
+        "interaction_id": "dense_zero_readout_105",
+        "description": "Cell density meter display reads 0.00 during cuvette/sample handling.",
+        "objects_involved": [
+          "ultrospec_10_cell_density_meter"
+        ],
+        "protocol_relevance": "Additional evidence for zero/blank meter state.",
+        "confidence": "medium",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "confidence": "high",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 36,
+    "timestamp_seconds": 108.0,
+    "timestamp": "01:48",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 37,
+    "timestamp_seconds": 111.0,
+    "timestamp": "01:51",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 38,
+    "timestamp_seconds": 114.0,
+    "timestamp": "01:54",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 39,
+    "timestamp_seconds": 117.0,
+    "timestamp": "01:57",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 40,
+    "timestamp_seconds": 120.0,
+    "timestamp": "02:00",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 41,
+    "timestamp_seconds": 123.0,
+    "timestamp": "02:03",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 42,
+    "timestamp_seconds": 126.0,
+    "timestamp": "02:06",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 43,
+    "timestamp_seconds": 129.0,
+    "timestamp": "02:09",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 44,
+    "timestamp_seconds": 132.0,
+    "timestamp": "02:12",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cell density meter display is readable and shows 0.37.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "ultrospec_10_cell_density_meter",
+        "label": "cell density meter / spectrophotometer",
+        "bbox": [
+          0.46,
+          0.43,
+          0.64,
+          0.84
+        ],
+        "tooltip_explanation": "An optical instrument used to estimate how cloudy a liquid culture is. In yeast work, a visible OD or density value can indicate culture growth or sample concentration.",
+        "evidence_text": "White bench instrument labeled McClure Lab / Ultrospec 10 Cell Density Meter is visible.",
+        "confidence": "high",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [
+      {
+        "text": "0.37",
+        "source": "cell density meter display",
+        "bbox": [
+          0.485,
+          0.55,
+          0.595,
+          0.675
+        ],
+        "confidence": "high",
+        "notes": "",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "numeric_readouts": [
+      {
+        "value": "0.37",
+        "unit": "",
+        "source": "cell density meter display",
+        "bbox": [
+          0.485,
+          0.55,
+          0.595,
+          0.675
+        ],
+        "confidence": "high",
+        "notes": "Read directly from dense frame display.",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "interactions": [
+      {
+        "interaction_id": "dense_037_readout_132",
+        "description": "Cell density meter display reads 0.37.",
+        "objects_involved": [
+          "ultrospec_10_cell_density_meter"
+        ],
+        "protocol_relevance": "Corroborates the 0.37 measurement seen in the orientation frame.",
+        "confidence": "high",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "confidence": "high",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 45,
+    "timestamp_seconds": 135.0,
+    "timestamp": "02:15",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cell density meter display is readable and shows 0.37.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "ultrospec_10_cell_density_meter",
+        "label": "cell density meter / spectrophotometer",
+        "bbox": [
+          0.46,
+          0.43,
+          0.64,
+          0.84
+        ],
+        "tooltip_explanation": "An optical instrument used to estimate how cloudy a liquid culture is. In yeast work, a visible OD or density value can indicate culture growth or sample concentration.",
+        "evidence_text": "White bench instrument labeled McClure Lab / Ultrospec 10 Cell Density Meter is visible.",
+        "confidence": "high",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [
+      {
+        "text": "0.37",
+        "source": "cell density meter display",
+        "bbox": [
+          0.485,
+          0.55,
+          0.595,
+          0.675
+        ],
+        "confidence": "high",
+        "notes": "",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "numeric_readouts": [
+      {
+        "value": "0.37",
+        "unit": "",
+        "source": "cell density meter display",
+        "bbox": [
+          0.485,
+          0.55,
+          0.595,
+          0.675
+        ],
+        "confidence": "high",
+        "notes": "Read directly from dense frame display.",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "interactions": [
+      {
+        "interaction_id": "dense_037_readout_135",
+        "description": "Cell density meter display reads 0.37.",
+        "objects_involved": [
+          "ultrospec_10_cell_density_meter"
+        ],
+        "protocol_relevance": "Corroborates the 0.37 measurement seen in the orientation frame.",
+        "confidence": "high",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "confidence": "high",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 46,
+    "timestamp_seconds": 138.0,
+    "timestamp": "02:18",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 47,
+    "timestamp_seconds": 141.0,
+    "timestamp": "02:21",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "agent_reviewed",
+    "scene_summary": "Dense frame: cell density meter display is readable and shows 0.60 while notes are being written.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [
+      {
+        "object_id": "ultrospec_10_cell_density_meter",
+        "label": "cell density meter / spectrophotometer",
+        "bbox": [
+          0.63,
+          0.34,
+          0.83,
+          0.74
+        ],
+        "tooltip_explanation": "An optical instrument used to estimate how cloudy a liquid culture is. In yeast work, a visible OD or density value can indicate culture growth or sample concentration.",
+        "evidence_text": "White bench instrument labeled McClure Lab / Ultrospec 10 Cell Density Meter is visible.",
+        "confidence": "high",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      },
+      {
+        "object_id": "measurement_sticky_note",
+        "label": "sticky note",
+        "bbox": [
+          0.43,
+          0.56,
+          0.57,
+          0.76
+        ],
+        "tooltip_explanation": "A temporary handwritten note. In this clip it appears to be used for recording instrument readouts, but exact text should be treated carefully.",
+        "evidence_text": "Yellow sticky note with handwritten measurement values.",
+        "confidence": "medium",
+        "identity_status": "observed",
+        "validity_status": "agent_reviewed",
+        "bbox_source": "curated_visual_review"
+      }
+    ],
+    "visible_text": [
+      {
+        "text": "0.60",
+        "source": "cell density meter display",
+        "bbox": [
+          0.705,
+          0.49,
+          0.775,
+          0.56
+        ],
+        "confidence": "high",
+        "notes": "",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "numeric_readouts": [
+      {
+        "value": "0.60",
+        "unit": "",
+        "source": "cell density meter display",
+        "bbox": [
+          0.705,
+          0.49,
+          0.775,
+          0.56
+        ],
+        "confidence": "high",
+        "notes": "Read directly from dense frame display.",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "interactions": [
+      {
+        "interaction_id": "dense_060_readout_141",
+        "description": "Cell density meter display reads 0.60 while notes are being written.",
+        "objects_involved": [
+          "ultrospec_10_cell_density_meter",
+          "measurement_sticky_note"
+        ],
+        "protocol_relevance": "Corroborates the 0.60 measurement seen in the orientation frame.",
+        "confidence": "high",
+        "validity_status": "agent_reviewed",
+        "evidence_source": "curated_visual_review"
+      }
+    ],
+    "confidence": "high",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 48,
+    "timestamp_seconds": 144.0,
+    "timestamp": "02:24",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  },
+  {
+    "video_id": "C-yeast",
+    "pass": "dense",
+    "frame_index": 49,
+    "timestamp_seconds": 147.0,
+    "timestamp": "02:27",
+    "source_analyzer": "curated_c_yeast",
+    "validity_status": "no_confirmed_extraction",
+    "scene_summary": "Reviewed frame from C-yeast bench video; no protocol-critical visual change was confirmed at this timestamp.",
+    "likely_context": "Yeast/culture measurement workflow context; statements below are visual observations from sampled frames, not a validated wet-lab protocol.",
+    "detected_objects": [],
+    "visible_text": [],
+    "numeric_readouts": [],
+    "interactions": [],
+    "confidence": "low",
+    "uncertainty_notes": [
+      "Curated from sampled frames for this specific video; not a generic detector.",
+      "Do not convert these observations into operational wet-lab instructions without official protocol validation."
+    ]
+  }
+]

@@ -1579,7 +1579,7 @@ def write_protocol_markdown(
             "- Confirm exact experiment step names against the ground-truth protocol text.",
             "- Confirm sample identities and object continuity for cuvettes/tubes/flasks.",
             "- Run higher-resolution OCR/crops for any instrument displays, tablet text, labels, pipette settings, or timers.",
-            "- Treat manually seeded observations as placeholders until a VLM/OCR pass confirms them.",
+            "- Treat curated observations as clip-specific evidence; confirm sample identities, step names, and any operational protocol details against the official protocol.",
             "",
         ]
     )
