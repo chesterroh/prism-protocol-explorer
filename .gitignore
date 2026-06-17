@@ -1,0 +1,44 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# macOS/editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Local OMX/session state
+.omx/
+
+# Private workshop / lab media
+*.mov
+*.mp4
+*.m4v
+*.avi
+*.webm
+*.wav
+*.mp3
+
+# Extracted frames, crops, screenshots, contact sheets, and viewers.
+# These may reproduce restricted workshop video content and must not be published.
+frames*/
+outputs*/
+**/explorer_frames/
+**/crops/
+**/viewer/
+**/contact_sheet*.jpg
+**/contact_sheet*.png
+**/*frame*.jpg
+**/*frame*.png
+**/*thumbnail*.jpg
+**/*thumbnail*.png
+
+# Local secrets/config
+.env
+.env.*
+!.env.example
