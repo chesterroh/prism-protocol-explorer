@@ -1731,6 +1731,20 @@ def write_viewer(
       color: var(--text);
     }}
     .result-item {{ padding: 8px 0; border-bottom: 1px solid var(--border); }}
+    .readout-strip {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }}
+    .readout-pill {{
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: #010409;
+      padding: 8px 10px;
+      font-size: 13px;
+    }}
+    .readout-pill strong {{ color: #ffa657; font-size: 15px; }}
     code {{ color: #ffa657; }}
   </style>
 </head>
@@ -1746,6 +1760,11 @@ def write_viewer(
     </aside>
     <section class="content">
       <div id="selected"></div>
+      <div class="panel">
+        <h2>Confirmed numeric readouts</h2>
+        <p class="muted">Fast view of reviewed instrument values. Full table remains below.</p>
+        <div id="readoutSummary"></div>
+      </div>
       <div class="grid">
         <div class="panel">
           <h2>Ask the evidence</h2>
@@ -1839,6 +1858,21 @@ def write_viewer(
       `).join('') + '</ul>';
     }}
 
+    function renderReadoutSummary() {{
+      const root = document.getElementById('readoutSummary');
+      if (!DATA.numeric_readouts.length) {{
+        root.innerHTML = '<p class="muted">No numeric readouts extracted.</p>';
+        return;
+      }}
+      root.innerHTML = '<div class="readout-strip">' + DATA.numeric_readouts.map(n => `
+        <div class="readout-pill">
+          <span class="timestamp">${{esc(n.timestamp)}}</span>
+          <strong>${{esc(n.value)}}${{n.unit ? ' ' + esc(n.unit) : ''}}</strong>
+          <span class="muted"> · ${{esc(n.confidence)}} · ${{esc(n.source)}}</span>
+        </div>
+      `).join('') + '</div>';
+    }}
+
     function renderTable(rootId, rows, columns) {{
       const root = document.getElementById(rootId);
       if (!rows.length) {{
@@ -1880,6 +1914,7 @@ def write_viewer(
 
     renderTimeline();
     renderSelected();
+    renderReadoutSummary();
     renderDevices();
     renderTable('numeric', DATA.numeric_readouts, ['timestamp','value','unit','source','confidence','validity_status','source_analyzer','notes']);
     renderTable('events', DATA.events, ['timestamp_start','action_observed','objects_involved','values_extracted','protocol_implication','confidence','validity_status']);
